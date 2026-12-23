@@ -2,7 +2,7 @@
 
 A Geode mod for Geometry Dash 2.2091 that counts the frame window of every click in a level.
 
-**Download:** get `DeadFrame.geode` from the Releases page.
+**[Download DeadFrame here](https://github.com/YOUR-USERNAME/DeadFrame/releases)**
 
 - Android: tested
 - Windows: not tested yet
